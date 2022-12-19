@@ -24,11 +24,11 @@ A choice must be made for the persistance-type of the gui-json-node. It can be e
 
 `innervarob["dropdown1"] = g_html_json.setDropDown(gui_jnob, "All_tables", @"All_tables", 1)`
 
-Above code fills the select/combo with tables and views for the selected database, but any db can plugged under it; the code is generic (or should untill proven otherwise). 
+Above code fills the select/dropdown with tables and views for the chosen database, but any db can be plugged under it; the code is generic (or should be untill proven otherwise). 
 
 `if @"curaction" == "some-action": do something`
 
-The curaction-variable come from a textarea-element, which is set when certain buttons are clicked. It enables the route-code to do specific actions, like if they were procedures within the route. 
+The curaction-variable comes from a textarea-element, which is set when certain buttons are clicked. It enables the route-code to do specific actions, like if they were procedures within the route. 
 
 `fieldtypesq = getFieldAndTypeList(@"All_tables")`
 
