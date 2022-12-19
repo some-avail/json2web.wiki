@@ -29,3 +29,13 @@ Above code fills the select/combo with tables and views for the selected databas
 `if @"curaction" == "some-action": do something`
 
 The curaction-variable come from a textarea-element, which is set when certain buttons are clicked. It enables the route-code to do specific actions, like if they were procedures within the route. 
+
+`fieldtypesq = getFieldAndTypeList(@"All_tables")`
+
+Above assignment shows that fields and types are retrieved from the sqlite-system-table "sqlite_master". Because it is a generic database-form, the sql-create-strings must be parsed to retrieve field and type information.
+
+`graftJObjectToTree(@"All_tables", firstelems_pathsq, gui_jnob, createHtmlTableNodeFromDB(@"All_tables"))`
+
+Above procedure create a json-node in which all the data of the chosen db-table is written; this node is grafted to the main gui-node.
+
+
