@@ -20,5 +20,12 @@ The request-type GET I only use initially to get the first page-load, after whic
 
 #### project_startup.nim
 As the names says the project is compiled / started from here, so this is the cause of all other happenings. Firstly a GET is processed to get the basic website. Then a POST is in the route where the real stuff happens. 
-A choice must be made for the persistance-type of the gui-json-node. It can be either non-persistent, persistent in memory or persistent on disk. The first and the third option enable multi-threading, the second doesnt, because it uses a globar variable. Depending on the program-case you have to pick one. Datajson is still a simple application which can do without persistence, but persistence is may be necessary for complex guis. In case of a complex offline app I would go for persistence in memory, in case of a complex web-app I would go for persistence on disk, to enable multi-threading.
+A choice must be made for the persistance-type of the gui-json-node. It can be either non-persistent, persistent in memory or persistent on disk. The first and the third option enable multi-threading, the second doesnt, because it uses a globar variable. Depending on the program-case you have to pick one. Datajson is still a simple application which can do without persistence, but persistence is may be necessary for complex guis. In case of a complex offline app I would go for persistence in memory, in case of a complex web-app I would go for persistence on disk, to enable multi-threading. The persistence is set in the module datajson_loadjson.nim.
 
+`innervarob["dropdown1"] = g_html_json.setDropDown(gui_jnob, "All_tables", @"All_tables", 1)`
+
+Above code fills the select/combo with tables and views for the selected database, but any db can plugged under it; the code is generic (or should untill proven otherwise). 
+
+`if @"curaction" == "some-action": do something`
+
+Above code 
