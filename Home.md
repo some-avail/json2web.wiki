@@ -28,4 +28,4 @@ Above code fills the select/combo with tables and views for the selected databas
 
 `if @"curaction" == "some-action": do something`
 
-Above code 
+The curaction-variable come from a textarea-element, which is set when certain buttons are clicked. It enables the route-code to do specific actions, like if they were procedures within the route. 
