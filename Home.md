@@ -36,6 +36,7 @@ Above assignment shows that fields and types are retrieved from the sqlite-syste
 
 `graftJObjectToTree(@"All_tables", firstelems_pathsq, gui_jnob, createHtmlTableNodeFromDB(@"All_tables"))`
 
-Above procedure create a json-node in which all the data of the chosen db-table is written; this node is grafted to the main gui-node.
+Above procedure creates a json-node in which all the data of the chosen db-table is written; this node is grafted to the main gui-node.
 
+`innervarob["table01"] = g_html_json.setTableDbOpt(gui_jnob, @"All_tables", showelems)`
 
