@@ -75,7 +75,7 @@ The procedure setTableDbOpt retrieves data from the json-node gui_jnob and conve
 
 Above statement is the core of the cookie-tunnel; a function from the server-code is requested from the client-javascript by means of a cookie. These possible cookie-commands are checked every pass, and when present, the function is executed. The cookie-tunnel is used in Scricon, but not in Datajson, where the curaction-approach (element-value) is used. The element-value-approach is simpler, but with the cookie-tunnel more info can be sent to the server.
 
-#### Project_loadjson.nim
+#### project_loadjson.nim
 
 This module handles the loading of the json-node in which gui-elements are stored. As said before, there are 3 modes in which the json-nodes can exist:
 * no persistence between route-passes; a json-file is loaded and objectified, changes can be made in the route, but are lost when the route is finished. Good for simple online gui's. Multi-threading is possible.
@@ -84,7 +84,7 @@ This module handles the loading of the json-node in which gui-elements are store
 
 With on-disk storage the subfolder "stored_gui_nodes" is used.
 
-#### Project_logic.nim
+#### project_logic.nim
 
 Project-specific procedures. Currently only used for tabID-generation.
 
@@ -95,6 +95,5 @@ Instead of db_sqlite there are also comparable libs like tiny_sqlite with some a
 
 To create a generic database-form Datajson accesses the sqlite-system-table called "sqlite_master" in which  meta-information is stored.
 
-
-
+#### g_db2json.nim
 
