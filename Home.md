@@ -100,3 +100,12 @@ To create a generic database-form Datajson accesses the sqlite-system-table call
 #### g_db2json.nim
 Generic module to transfer data from the database to a json-object (jnob). This jnob is used separately or integrated in 
 (a copy of) the json-definition (jnob). Currently a html-table-node or select/dropdown-node can be created.
+
+#### g_json_plus.nim
+Some extra functions compared to standard-module json for easier handling of json-situations.
+
+#### g_html_json.nim
+Generic module and functions to generate html-code based on an external gui-def in json-format (project_gui.json) or a derivative of that.
+Remark: Do not use hyphenated element-names because they cannot be reused in javascript.
+
+
