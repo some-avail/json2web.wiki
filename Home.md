@@ -23,10 +23,17 @@ The request-type GET I only use initially to get the first page-load, after whic
 The following files are relevant:
 
 
-* project_somefunction.nim, with (abbreviated):
- * p-startup.nim
- * p-loadjson.nim
-* g_somegenericmodule.nim
+* project_somefunction.nim, with * for Project:
+  * *_startup.nim
+  * *_loadjson.nim
+  * *_logic.nim
+* g_somegenericmodule.nim:
+  * g_database.nim
+  * g_db2json.nim
+  * g_html_json.nim
+  * g_json_plus.nim
+  * g_templates.nim
+  * g_tools.nim
 * project_inner.html
 * project_outer.html
 * project_gui.json
