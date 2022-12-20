@@ -116,3 +116,14 @@ General functions should go in here. Currently some functions for the cookie-tun
 A few (experimental) templates. WithFile and some experimental timing-templates to measure the duration of functions.
 
 
+#### The other non-nim files
+* project_inner.html
+* project_outer.html
+* project_gui.json
+* /public/project_sheet.css
+* /public/project_script.js
+* project.db
+
+As said 
+
+To be continued...
