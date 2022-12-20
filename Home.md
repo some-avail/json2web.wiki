@@ -42,7 +42,11 @@ Above procedure creates a json-node in which all the data of the chosen db-table
 
 `innervarob["table01"] = g_html_json.setTableDbOpt(gui_jnob, @"All_tables", showelems)`
 
-The procedure setTableDbOpt retrieves data from the json-node and converts it to an html-table which is then assigned to moustachu-object "table01".
+The procedure setTableDbOpt retrieves data from the json-node gui_jnob and converts it to an html-table which is then assigned to moustachu-object "table01" in project_innner.html. The showelems-parameter is an enumeration that enables different formats of the table, like without filter, or without radio-boxes etc.
+
+
+
+
 
 
 
