@@ -22,11 +22,13 @@ The request-type GET I only use initially to get the first page-load, after whic
 As the names says the project is compiled / started from here, so this is the cause of all other happenings. Firstly a GET is processed to get the basic website. Then a POST is in the route where the real stuff happens. 
 A choice must be made for the persistance-type of the gui-json-node. It can be either non-persistent, persistent in memory or persistent on disk. The first and the third option enable multi-threading, the second does not, because it uses a global variable. Depending on the program-case you have to pick one. Datajson is still a simple application which can do without persistence, but persistence may be necessary for complex guis (like with chained selects). In case of a complex offline app I would go for persistence in memory, in case of a complex web-app I would go for persistence on disk, to enable multi-threading. The persistence is set in the module datajson_loadjson.nim. When persistence is enabled, a tabID is generated to discriminate between multiple tab and their json-nodes. The tabID is left-above in the page.
 
+Below I will discuss some code-statements that are important to the functioning of json2web / datajson.
+
 `innervarob["dropdown1"] = g_html_json.setDropDown(gui_jnob, "All_tables", @"All_tables", 1)`
 
-Above code fills the select/dropdown with tables and views for the chosen database, but any db can be plugged under it; the code is generic (or should be untill proven otherwise). 
+Above code fills the select/dropdown with a list of tables and views for the chosen database, but any db can be plugged under it; the code is generic (or should be untill proven otherwise). The innervarob-variable is the moustachu-object for project_inner.html and specifically called dropdown1.
 
-`if @"curaction" == "some-action": do something`
+`if @"curaction" == "some-action": do that action`
 
 The curaction-variable comes from a textarea-element, which is set when certain buttons are clicked. It enables the route-code to do specific actions, like if they were procedures within the route. 
 
@@ -36,7 +38,9 @@ Above assignment shows that fields and types are retrieved from the sqlite-syste
 
 `graftJObjectToTree(@"All_tables", firstelems_pathsq, gui_jnob, createHtmlTableNodeFromDB(@"All_tables"))`
 
-Above procedure creates a json-node in which all the data of the chosen db-table is written; this node is grafted to the main gui-node.
+Above procedure creates a json-node in which all the data of the chosen db-table is written; this node is then grafted to the main gui-node.
 
 `innervarob["table01"] = g_html_json.setTableDbOpt(gui_jnob, @"All_tables", showelems)`
+
+
 
