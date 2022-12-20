@@ -26,7 +26,7 @@ Below I will discuss some code-statements that are important to the functioning 
 
 `innervarob["dropdown1"] = g_html_json.setDropDown(gui_jnob, "All_tables", @"All_tables", 1)`
 
-Above code fills the select/dropdown with a list of tables and views for the chosen database, but any db can be plugged under it; the code is generic (or should be untill proven otherwise). The innervarob-variable is the moustachu-object for project_inner.html and specifically called dropdown1.
+Above code fills the select/dropdown with a list of tables and views for the chosen database, but any db can be plugged under it; the code is generic (or should be untill proven otherwise). The innervarob-variable is the moustachu-object for project_inner.html and specifically called dropdown1. The return-value @"All_tables" indicates the currently selected table (or view) from the dropdown "All_tables". The value can also be called as request.params["All_tables"]
 
 `if @"curaction" == "some-action": do that action`
 
@@ -41,6 +41,8 @@ Above assignment shows that fields and types are retrieved from the sqlite-syste
 Above procedure creates a json-node in which all the data of the chosen db-table is written; this node is then grafted to the main gui-node.
 
 `innervarob["table01"] = g_html_json.setTableDbOpt(gui_jnob, @"All_tables", showelems)`
+
+The procedure setTableDbOpt retrieves data from the json-node and converts it to an html-table which is then assigned to moustachu-object "table01".
 
 
 
