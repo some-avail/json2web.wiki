@@ -18,7 +18,20 @@ Element-values together with the cookie-tunnel (later) are two ways to let the w
 
 The request-type GET I only use initially to get the first page-load, after which I only use POST. In POST the above-mentioned element-values are returned when the page is **SUBMITted** to the webserver. You can also feed information thru a GET to server by suffixing the info to the web-address, but I haven't used that much.
 
-### The modules in Json2web
+### The files in Json2web
+
+The following files are relevant:
+
+* g_somegenericmodule.nim
+* project_somefunction.nim
+* project.db
+* project_inner.html
+* project_outer.html
+* project_gui.json
+* /public/project_sheet.css
+* /public/project_script.js
+* /stored_gui_nodes/      use dir only when persistOnDisk is chosen
+
 
 #### project_startup.nim
 As the names says the project is compiled / started from here, so this is the cause of all other happenings. Firstly a GET is processed to get the basic website. Then a POST is in the route where the real stuff happens. 
@@ -49,19 +62,6 @@ The procedure setTableDbOpt retrieves data from the json-node gui_jnob and conve
 `innervarob[mousvarnamest] = g_tools.runFunctionFromClient(funcpartsta, gui_jnob)`
 
 Above statement is the core of the cookie-tunnel; a function from the server-code is requested from the client-javascript by means of a cookie. These possible cookie-commands are checked every pass, and when present, the function is executed. The cookie-tunnel is used in Scricon, but not in Datajson, where the curaction-approach (element-value) is used. The element-value-approach is simpler, but with the cookie-tunnel more info can be sent to the server.
-
-Besides project_startup.nim, the following files were relevant:
-
-* g_somegenericmodule.nim
-* project_somefunction.nim
-* project.db
-* project_inner.html
-* project_outer.html
-* project_gui.json
-* /public/project_sheet.css
-* /public/project_script.js
-* /stored_gui_nodes/      use dir only when persistOnDisk is chosen
-
 
 
 
