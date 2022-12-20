@@ -32,6 +32,7 @@ The following files are relevant:
 * /public/project_script.js
 * /stored_gui_nodes/      use dir only when persistOnDisk is chosen
 
+***
 
 #### project_startup.nim
 As the names says the project is compiled / started from here, so this is the cause of all other happenings. Firstly a GET is processed to get the basic website. Then a POST is in the route where the real stuff happens. 
