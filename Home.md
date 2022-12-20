@@ -41,7 +41,7 @@ The following files are relevant:
 * /public/project_script.js
 * project.db
 
-* /stored_gui_nodes/      use dir only when persistOnDisk is chosen
+* /stored_gui_nodes/      dir is used only when persistOnDisk is chosen
 
 ***
 
@@ -75,8 +75,37 @@ The procedure setTableDbOpt retrieves data from the json-node gui_jnob and conve
 
 Above statement is the core of the cookie-tunnel; a function from the server-code is requested from the client-javascript by means of a cookie. These possible cookie-commands are checked every pass, and when present, the function is executed. The cookie-tunnel is used in Scricon, but not in Datajson, where the curaction-approach (element-value) is used. The element-value-approach is simpler, but with the cookie-tunnel more info can be sent to the server.
 
+#### Project_loadjson.nim
+
+This module handles the loading of the json-node in which gui-elements are stored. As said before, there are 3 modes in which the json-nodes can exist:
+* no persistence between route-passes; a file is loaded, changes can be made in the route, but are lost when the rout is finished.
+* persistence between route-passes in memory;
 
 
+This module concerns both the initial json-node
+  and the stored json-node that is bound to a tab-ID.
+
+
+  Initial node:
+  Read the json-file, convert it to a jnob,
+  load additional public data to the jnob, and 
+  expose it as function.
+
+  Public in this context means unchangable data
+  relevant to all users.
+  User-data must be loaded from the routes-location
+  in project_startup.nim to avoid shared data.
+
+  Stored node (in mem or on disk):
+  In this all tab-specific changes are stored, so 
+  that the state of the tab's gui is saved. 
+  When saved in memory this breaks multi-threading 
+  because of a global var.
+  When saved on disk the global var is omitted and 
+  you can compile with multi-threading.
+
+  The below constant "persisttype" determines the 
+  behaviour.
 
 
 
