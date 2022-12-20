@@ -44,6 +44,9 @@ Above procedure creates a json-node in which all the data of the chosen db-table
 
 The procedure setTableDbOpt retrieves data from the json-node gui_jnob and converts it to an html-table which is then assigned to moustachu-object "table01" in project_innner.html. The showelems-parameter is an enumeration that enables different formats of the table, like without filter, or without radio-boxes etc.
 
+`innervarob[mousvarnamest] = g_tools.runFunctionFromClient(funcpartsta, gui_jnob)`
+
+Above statement is the core of the cookie-tunnel; a function from the server-code is requested from the client-javascript by means of a cookie. These possible cookie-commands are checked every pass, and when present, the function is executed.
 
 
 
