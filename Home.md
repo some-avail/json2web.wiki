@@ -50,6 +50,18 @@ The procedure setTableDbOpt retrieves data from the json-node gui_jnob and conve
 
 Above statement is the core of the cookie-tunnel; a function from the server-code is requested from the client-javascript by means of a cookie. These possible cookie-commands are checked every pass, and when present, the function is executed. The cookie-tunnel is used in Scricon, but not in Datajson, where the curaction-approach (element-value) is used. The element-value-approach is simpler, but with the cookie-tunnel more info can be sent to the server.
 
+Besides project_startup.nim, the following files were relevant:
+
+* g_somegenericmodule.nim
+* project_somefunction.nim
+* project.db
+* project_inner.html
+* project_outer.html
+* project_gui.json
+* /public/project_sheet.css
+* /public/project_script.js
+* /stored_gui_nodes/      use dir only when persistOnDisk is chosen
+
 
 
 
