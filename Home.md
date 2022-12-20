@@ -112,3 +112,6 @@ Remark: Do not use hyphenated element-names because they cannot be reused in jav
 #### g_tools.nim
 General functions should go in here. Currently some functions for the cookie-tunnel and a derivative (split2) of the strutils-split-function that can handle case-insensitive splits.
 
+#### g_templates.nim
+A few (experimental) templates.
+
