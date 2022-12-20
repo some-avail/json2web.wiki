@@ -109,3 +109,6 @@ Generic module and functions to generate html-code based on an external gui-def 
 Remark: Do not use hyphenated element-names because they cannot be reused in javascript.
 
 
+#### g_tools.nim
+General functions should go in here. Currently some functions for the cookie-tunnel and a derivative (split2) of the strutils-split-function that can handle case-insensitive splits.
+
