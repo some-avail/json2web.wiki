@@ -22,14 +22,18 @@ The request-type GET I only use initially to get the first page-load, after whic
 
 The following files are relevant:
 
+
+* project_somefunction.nim, with (abbreviated):
+ * p-startup.nim
+ * p-loadjson.nim
 * g_somegenericmodule.nim
-* project_somefunction.nim
-* project.db
 * project_inner.html
 * project_outer.html
 * project_gui.json
 * /public/project_sheet.css
 * /public/project_script.js
+* project.db
+
 * /stored_gui_nodes/      use dir only when persistOnDisk is chosen
 
 ***
