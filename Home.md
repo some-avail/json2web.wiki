@@ -84,4 +84,17 @@ This module handles the loading of the json-node in which gui-elements are store
 
 With on-disk storage the subfolder "stored_gui_nodes" is used.
 
+#### Project_logic.nim
+
+Project-specific procedures. Currently only used for tabID-generation.
+
+#### g_database.nim
+Abstraction-layer-module for the sqlite-db thru the lib db_sqlite. This means that you can run SQL-statements without using SQL; instead by using parametrized procs.
+
+Instead of db_sqlite there are also comparable libs like tiny_sqlite with some advantages. However db_sqlite is api-compatible with db_postgres and db_mysql, so those could be supported without to much changes (not yet tried).
+
+To create a generic database-form Datajson accesses the sqlite-system-table called "sqlite_master" in which  meta-information is stored.
+
+
+
 
