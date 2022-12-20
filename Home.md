@@ -78,35 +78,10 @@ Above statement is the core of the cookie-tunnel; a function from the server-cod
 #### Project_loadjson.nim
 
 This module handles the loading of the json-node in which gui-elements are stored. As said before, there are 3 modes in which the json-nodes can exist:
-* no persistence between route-passes; a json-file is loaded and objectified, changes can be made in the route, but are lost when the route is finished. Good for simple gui's. Multi-threading is possible.
+* no persistence between route-passes; a json-file is loaded and objectified, changes can be made in the route, but are lost when the route is finished. Good for simple online gui's. Multi-threading is possible.
 * persistence between route-passes in memory; a json-file is loaded and objectified, changes are remembered over route-passes in global variable. This negates the option of multi-threading. Good for complex, standalone (offline) applications.
-* 
+* persistence between route-passes on disk; a json-file is loaded and objectified, changes are remembered over route-passes because they are written to disk. Multi-threading is possible. Good for complex online web-applications.
 
-This module concerns both the initial json-node
-  and the stored json-node that is bound to a tab-ID.
-
-
-  Initial node:
-  Read the json-file, convert it to a jnob,
-  load additional public data to the jnob, and 
-  expose it as function.
-
-  Public in this context means unchangable data
-  relevant to all users.
-  User-data must be loaded from the routes-location
-  in project_startup.nim to avoid shared data.
-
-  Stored node (in mem or on disk):
-  In this all tab-specific changes are stored, so 
-  that the state of the tab's gui is saved. 
-  When saved in memory this breaks multi-threading 
-  because of a global var.
-  When saved on disk the global var is omitted and 
-  you can compile with multi-threading.
-
-  The below constant "persisttype" determines the 
-  behaviour.
-
-
+With on-disk storage the subfolder "stored_gui_nodes" is used.
 
 
