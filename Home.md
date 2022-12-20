@@ -120,10 +120,18 @@ A few (experimental) templates. WithFile and some experimental timing-templates 
 * project_inner.html
 * project_outer.html
 * project_gui.json
+* project.db
 * /public/project_sheet.css
 * /public/project_script.js
-* project.db
 
-As said 
 
-To be continued...
+On the basis of a request the web-server sends an html-file to the client / browser. The composistion of the sendable html-file is as follows: custom elements are embedded in (the moustachu-vars of) the project_inner.html, which at its turn is embedded in (a moustachu-var of) project_outer.html.
+
+project_gui.json is the file in which gui-elements are defined. 
+
+project.db is the sqlite-database.
+
+project_sheet.css is css-style-sheet that formats all html-elements and is called from project_outer.html. 
+
+project_script.js is also called from project_outer.html. It contains 
+
