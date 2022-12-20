@@ -78,9 +78,9 @@ Above statement is the core of the cookie-tunnel; a function from the server-cod
 #### Project_loadjson.nim
 
 This module handles the loading of the json-node in which gui-elements are stored. As said before, there are 3 modes in which the json-nodes can exist:
-* no persistence between route-passes; a file is loaded, changes can be made in the route, but are lost when the rout is finished.
-* persistence between route-passes in memory;
-
+* no persistence between route-passes; a json-file is loaded and objectified, changes can be made in the route, but are lost when the route is finished. Good for simple gui's. Multi-threading is possible.
+* persistence between route-passes in memory; a json-file is loaded and objectified, changes are remembered over route-passes in global variable. This negates the option of multi-threading. Good for complex, standalone (offline) applications.
+* 
 
 This module concerns both the initial json-node
   and the stored json-node that is bound to a tab-ID.
