@@ -133,5 +133,8 @@ project.db is the sqlite-database.
 
 project_sheet.css is css-style-sheet that formats all html-elements and is called from project_outer.html. 
 
-project_script.js is also called from project_outer.html. It contains 
+project_script.js is also referenced from project_outer.html. Javascript is important because it can catch and process events from the user who is clicking on buttons, writing text and so on. Without javascript there is only one user-event: Submit the form to web-server. Now with javascript all kinds of things can be done without sending anything to the web-server. 
+
+However, the database is still on / behind the web-server, so database-operations must be done there. From that is perspective it usefull if javascript can run server-code. It can do that only indirectly (according to my state of knowlegde) in two ways, as allready explained:
+-using element-values as indicator that something must be done. 
 
