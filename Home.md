@@ -139,7 +139,7 @@ However, the database is still on / behind the web-server, so database-operation
 - using element-values as indicator that something must be done. @"curaction" is the value of the textarea that I use much in Datajson to what action must be currently done in the route.
 - sending a cookie with an command embedded in it. Study the javascript in Scricon to see how it can be done.
 
-There are alternive ways to communicate with the server, but I have not learned them yet. (and i must still see if they are not too cumbersome).
+There appear to be alternative ways to communicate with the server, but I have not learned them yet. (and i must still see if they are not too cumbersome).
 
 Thanxs all,
 Joris.
