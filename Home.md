@@ -14,7 +14,7 @@ The disadvantage of web-pages is that they are allmost stateless; that is little
 
 Helping in this comes in Moustachu. It can create place-holders in a website (moustachu-variables), in which later html-code can be substituted. Json2web (j2w) uses this pretty much. Firstly the web-page project_inner.html is substituted in project_outer.html by means of such a moustachu-variable. Secondly multiple html-elements are generated and substituted in project_inner.html by means of these moustachu-vars (in 2 or 3 curly braces). So from the webserver-perspective writing to the web-page happens thru these mous-vars, whereas reading element-values from a web-page happens thru the jester-variable request.params, in which all the control-values are stored.
 
-Element-values together with the cookie-tunnel (later) are two ways to let the webserver (that us) know what actions must be taken.
+Element-values together with the cookie-tunnel (later) are two ways to let the webserver (that's us) know what actions must be taken.
 
 The request-type GET I only use initially to get the first page-load, after which I only use POST. In POST the above-mentioned element-values are returned when the page is **SUBMITted** to the webserver. You can also feed information thru a GET to server by suffixing the info to the web-address, but I haven't used that much.
 
